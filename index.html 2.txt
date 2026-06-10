@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Skills Academy</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Digital Skills Academy</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero">
+    <img src="images/banner.jpg" alt="Digital Skills Training Banner">
+    <h2>Learn Digital Skills for the Future</h2>
+    <p>Empowering students with practical technology skills.</p>
+</section>
+
+<section>
+    <h2>Welcome to Our Academy</h2>
+    <p>
+        We provide professional training in Web Development,
+        Graphic Design, Data Analysis, Digital Marketing and Cybersecurity.
+    </p>
+</section>
+
+<section class="courses">
+    <h2>Featured Courses</h2>
+
+    <article>
+        <img src="images/webdev.jpg" alt="Web Development">
+        <h3>Web Development</h3>
+    </article>
+
+    <article>
+        <img src="images/graphics.jpg" alt="Graphic Design">
+        <h3>Graphic Design</h3>
+    </article>
+
+    <article>
+        <img src="images/data.jpg" alt="Data Analysis">
+        <h3>Data Analysis</h3>
+    </article>
+
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Digital Skills Academy</p>
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+</body>
+</html>
